@@ -215,15 +215,41 @@ The project generates the following visualizations:
 ### Synthetic Sensor Data
 
 - Sensor Temperature Readings
+
+<img width="3456" height="1407" alt="sensor_temperature_readings" src="https://github.com/user-attachments/assets/98c02d66-b24d-429a-82e0-18d6c7535f79" />
+
+  
 - Actual Sensor Anomalies
+
+<img width="3456" height="1407" alt="actual_anomalies_sensor_temperature_readings" src="https://github.com/user-attachments/assets/b1eb864c-acc3-473a-9a35-ccaf1ac71f1b" />
+
+
 - Isolation Forest Detected Anomalies
+
+<img width="3456" height="1638" alt="detected_anomalies" src="https://github.com/user-attachments/assets/477bb7f7-8ff8-41fa-917c-40781ea6121b" />
+
+
 - Confusion Matrix
+
+<img width="1620" height="1361" alt="Confusion_Matrix" src="https://github.com/user-attachments/assets/41bd55fa-0b09-4bb5-8535-3e8097d8de9a" />
+  
 
 ### Real-World NAB Dataset
 
 - Real-World Ambient Temperature Data
+
+<img width="4144" height="1467" alt="NAB_Real-World_Ambient_Temperature_Data" src="https://github.com/user-attachments/assets/bfc86b21-459b-4fd8-a092-aa3ae4553d99" />
+
+  
 - NAB Dataset Isolation Forest Results
+
+<img width="4144" height="1767" alt="NAB_Dataset_Isolation_Forest_Results" src="https://github.com/user-attachments/assets/de39d7cf-bb77-4c47-8d8e-badf1b7836a7" />
+
+  
 - NAB Dataset Confusion Matrix
+
+<img width="1768" height="1407" alt="nab_confusion_matrix" src="https://github.com/user-attachments/assets/1356cd9d-cd16-4682-8d65-457398a4fabd" />
+
 
 All generated visualizations and prediction results are saved in the `results/` directory.
 
